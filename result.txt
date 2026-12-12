@@ -1,0 +1,11 @@
+Run Time IST: 2026-12-12 17:05
+
+Nippon Silver BeES
+Previous Close : ₹148.18
+Current Price  : ₹144.66
+Dip  : -2.38%
+
+Nippon Gold BeES
+Previous Close : ₹105.45
+Current Price  : ₹104.51
+Dip  : -0.89%
