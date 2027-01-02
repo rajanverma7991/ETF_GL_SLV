@@ -1,0 +1,11 @@
+Run Time IST: 2027-01-02 13:01
+
+Nippon Silver BeES
+Previous Close : ₹140.46
+Current Price  : ₹140.82
+Gain : 0.26%
+
+Nippon Gold BeES
+Previous Close : ₹101.44
+Current Price  : ₹101.67
+Gain : 0.23%
